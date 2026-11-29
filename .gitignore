@@ -1,0 +1,16 @@
+# Local executables, test outputs and release archives
+*.exe
+*.pdb
+*.zip
+*.tmp
+测试结果.txt
+输入测试结果.txt
+设置.json
+# Only the public example belongs in version control
+脚本/*
+!脚本/示例-ASD-随机10%.json
+.vs/
+bin/
+obj/
+dist/
+发布准备/
