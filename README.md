@@ -4,6 +4,8 @@
 
 一个 Windows 桌面小工具。支持录制鼠标和键盘、编辑动作、保存脚本、循环回放，并为每条动作的等待时间设置可调的随机浮动。
 
+**[下载 Windows 版](https://github.com/kevinducn-creator/random-macro-recorder/releases/latest) · [反馈问题](https://github.com/kevinducn-creator/random-macro-recorder/issues)**
+
 ## 为什么做这个工具
 
 我需要重复执行一段键鼠操作，但不希望每次的间隔完全一样。比如录制时是等待 1 秒按 A、再等 1 秒按 S、再等 0.5 秒按 D，回放时希望时间能在指定范围内变化。
@@ -41,7 +43,7 @@
 
 使用 Windows 和 .NET Framework 4.x；当前实现基于 WinForms，无第三方运行库依赖。
 
-从源码构建后，双击 `鼠标键盘录制器.exe`：
+从 Releases 下载 ZIP 并解压（或从源码构建），双击 `鼠标键盘录制器.exe`：
 
 1. 按 **F8** 开始录制，窗口会最小化，然后操作目标软件。
 2. 再按 **F8** 结束录制。
